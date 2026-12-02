@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DUSHANBE CINEMA TJ - Ҷаҳони филмҳо">
+  <title>DUSHANBE CINEMA TJ</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#" class="logo">DUSHANBE <span>CINEMA TJ</span></a>
+
+  <nav>
+    <a href="#home">Асосӣ</a>
+    <a href="#movies">Филмҳо</a>
+    <a href="#favorites">Дӯстдоштаҳо</a>
+  </nav>
+
+  <div class="search-box">
+    <input id="searchInput" type="text"
+      placeholder="Ҷустуҷӯи филм...">
+    <span>⌕</span>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <span class="tag">ТАНҲО ДАР DUSHANBE CINEMA</span>
+      <h1>ҶАҲОНИ<br><span>ФИЛМҲО</span></h1>
+      <p>
+        Беҳтарин филмҳо, сериалҳо ва трейлерҳо.
+        Ҷаҳони синаморо бо мо кашф намо!
+      </p>
+      <button class="primary-btn" id="heroBtn">
+        ▶ Тамошои трейлер
+      </button>
+    </div>
+  </section>
+
+  <section class="categories" id="movies">
+    <div>
+      <h2>Филмҳоро кашф кун</h2>
+      <p>Филми дӯстдоштаи худро интихоб намо.</p>
+    </div>
+
+    <select id="genreFilter">
+      <option value="all">Ҳамаи жанрҳо</option>
+      <option value="action">Экшн</option>
+      <option value="comedy">Комедия</option>
+      <option value="drama">Драма</option>
+      <option value="fantasy">Фантастика</option>
+      <option value="adventure">Саргузашт</option>
+    </select>
+  </section>
+
+  <section class="movie-section">
+    <h2>🔥 Филмҳои машҳур</h2>
+    <div class="movie-grid" id="movieGrid"></div>
+  </section>
+
+  <section class="movie-section" id="favorites">
+    <h2>❤️ Филмҳои дӯстдоштаи ман</h2>
+    <div class="movie-grid" id="favoriteGrid"></div>
+  </section>
+</main>
+
+<div class="modal" id="movieModal">
+  <div class="modal-content">
+    <button class="close-btn" id="closeModal">✕</button>
+    <img id="modalImage" src="" alt="Постери филм">
+    <div class="modal-info">
+      <h2 id="modalTitle"></h2>
+      <p id="modalDescription"></p>
+      <p id="modalDetails"></p>
+      <button class="primary-btn" id="trailerBtn">
+        ▶ Тамошои трейлер
+      </button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <h2>DUSHANBE <span>CINEMA TJ</span></h2>
+  <p>© 2026 DUSHANBE CINEMA TJ. Ҳамаи ҳуқуқҳо ҳифз шудаанд.</p>
+  <p>Бо муҳаббат барои дӯстдорони синамо ❤️</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
